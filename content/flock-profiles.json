@@ -611,13 +611,18 @@
       "color_description": "Gray-bronze juvenile plumage, necks baring as the adult heads come in \u2014 first bronze turkeys on the farm",
       "color_description_as_of": null,
       "photo": "april-2026/bronze-turkey-poult-in-hand.jpg",
-      "notes": "2 Bronze Broad-Breasted turkeys from TSC. First bronze turkeys on the property. Coming up fast behind the white pair; live in the turkey pen inside Birdcatraz.",
+      "notes": "2 Bronze Broad-Breasted turkeys from TSC. First bronze turkeys on the property. Coming up fast behind the white pair; live in the turkey pen inside Birdcatraz. One of the two bronze hens went missing around 02-Dec-2026 (reported by the Boss that morning): she could not be found. Logged as a POTENTIAL loss, not confirmed: either taken by a predator or possibly hidden away nesting nearby (unlikely at about seven months old in December, but not ruled out). Update this entry to confirmed loss or found once known.",
       "location": "birdcatraz",
       "photos": [
         {
           "file": "april-2026/bronze-turkey-poult-in-hand.jpg"
         }
-      ]
+      ],
+      "possible_loss": {
+        "date_reported": "2026-12-02",
+        "count": 1,
+        "status": "missing, unconfirmed"
+      }
     },
     {
       "name": "Barred Rocks (2)",
