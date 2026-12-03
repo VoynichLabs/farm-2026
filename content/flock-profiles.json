@@ -591,7 +591,7 @@
       ]
     },
     {
-      "name": "Bronze turkeys (2)",
+      "name": "Bronze turkeys (1 of 2 remaining)",
       "breed": "Bronze Broad-Breasted Turkey",
       "hatch_date": "2026-04-25",
       "hatch_date_estimated": true,
@@ -611,18 +611,23 @@
       "color_description": "Gray-bronze juvenile plumage, necks baring as the adult heads come in \u2014 first bronze turkeys on the farm",
       "color_description_as_of": null,
       "photo": "april-2026/bronze-turkey-poult-in-hand.jpg",
-      "notes": "2 Bronze Broad-Breasted turkeys from TSC. First bronze turkeys on the property. Coming up fast behind the white pair; live in the turkey pen inside Birdcatraz. One of the two bronze hens went missing around 02-Dec-2026 (reported by the Boss that morning): she could not be found. Logged as a POTENTIAL loss, not confirmed: either taken by a predator or possibly hidden away nesting nearby (unlikely at about seven months old in December, but not ruled out). Update this entry to confirmed loss or found once known.",
+      "notes": "2 Bronze Broad-Breasted turkeys from TSC. First bronze turkeys on the property. Coming up fast behind the white pair; live in the turkey pen inside Birdcatraz. One of the two bronze hens went missing around 02-Dec-2026. CONFIRMED LOST 03-Dec-2026: the Boss found fresh feathers with meat still attached in the leaf litter within view of the house (photos IMG_1203, IMG_1205, IMG_1206, #farm). Predation; predator not identified. One bronze turkey remains.",
       "location": "birdcatraz",
       "photos": [
         {
           "file": "april-2026/bronze-turkey-poult-in-hand.jpg"
         }
       ],
-      "possible_loss": {
-        "date_reported": "2026-12-02",
-        "count": 1,
-        "status": "missing, unconfirmed"
-      }
+      "losses": [
+        {
+          "date": "2026-12-03",
+          "date_missing": "2026-12-02",
+          "count": 1,
+          "sex": "female",
+          "cause": "Predation (fresh feathers with tissue found near the house; predator not identified)",
+          "confirmed_by": "Boss, #farm, 03-Dec-2026"
+        }
+      ]
     },
     {
       "name": "Barred Rocks (2)",
