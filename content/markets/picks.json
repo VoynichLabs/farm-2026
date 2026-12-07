@@ -208,6 +208,26 @@
   ],
   "picks": [
     {
+      "date": "2026-12-07",
+      "ticker": "TSN",
+      "company": "Tyson Foods, Inc.",
+      "play": "SHARES — hold the high roost",
+      "conviction": 74,
+      "rating": "STRONG BUY",
+      "omen": "High-roost count up. Protein names lead. Tyson follows the perch.",
+      "frame": "/photos/markets/pick-tsn.jpg",
+      "frameTime": "2026-12-07 09:30 ET (market open)",
+      "model": "rotation schedule (weekday deterministic)",
+      "source": "Chicken Picks basket — Mon=TSN Tue=PPC Wed=ADM Thu=MOO Fri=CORN",
+      "birdReads": [
+        "Dark/Black — HIGH-ROOST, top-left ledge",
+        "Tan/Brown — GROUND, back-right corner",
+        "Brown Striped — HIGH-ROOST, center"
+      ],
+      "mood": "Decisive. Feed-adjacent.",
+      "realQuote": "TSN last $63.52 (+1.34%) — real, 2026-12-07"
+    },
+    {
       "date": "2026-12-04",
       "ticker": "CORN",
       "company": "Teucrium Corn Fund",
@@ -758,25 +778,6 @@
       ],
       "mood": "Decisive. Feed-adjacent.",
       "realQuote": "TSN last $56.7 (-0.65%) — real, 2026-10-26"
-    },
-    {
-      "date": "2026-10-23",
-      "ticker": "CORN",
-      "company": "Teucrium Corn Fund",
-      "play": "SHARES — long feed costs",
-      "conviction": 65,
-      "rating": "BUY",
-      "omen": "Empty feeder by 07:00. Feed-cost signal. Long the commodity.",
-      "frame": "",
-      "frameTime": "2026-10-23 09:30 ET (market open)",
-      "model": "rotation schedule (weekday deterministic)",
-      "source": "Chicken Picks basket — Mon=TSN Tue=PPC Wed=ADM Thu=MOO Fri=CORN",
-      "birdReads": [
-        "All birds — FEEDER, aggressive pecking",
-        "Empty bucket — BULLISH SIGNAL on CORN"
-      ],
-      "mood": "Hungry. Inflationary.",
-      "realQuote": "CORN last $17.79 (+0.06%) — real, 2026-10-23"
     }
   ],
   "analysts": [
@@ -908,40 +909,40 @@
     {
       "sym": "TSN",
       "name": "Tyson Foods",
-      "px": 63.8,
-      "chg": 1.77,
-      "date": "2026-12-04"
+      "px": 63.52,
+      "chg": 1.34,
+      "date": "2026-12-07"
     },
     {
       "sym": "PPC",
       "name": "Pilgrim's Pride",
-      "px": 29.83,
-      "chg": 1.6,
-      "date": "2026-12-04"
+      "px": 30.24,
+      "chg": 1.37,
+      "date": "2026-12-07"
     },
     {
       "sym": "ADM",
       "name": "Archer-Daniels-Midland",
-      "px": 67.23,
-      "chg": -0.12,
-      "date": "2026-12-04"
+      "px": 66.5,
+      "chg": 0.74,
+      "date": "2026-12-07"
     },
     {
       "sym": "MOO",
       "name": "VanEck Agribusiness ETF",
-      "px": 81.15,
+      "px": 81.58,
       "chg": 0.26,
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     {
       "sym": "CORN",
       "name": "Teucrium Corn Fund",
-      "px": 17.55,
-      "chg": -0.28,
-      "date": "2026-12-04"
+      "px": 17.37,
+      "chg": -1.03,
+      "date": "2026-12-07"
     }
   ],
-  "realAsOf": "2026-12-04",
+  "realAsOf": "2026-12-07",
   "benchmark": {
     "flock": "+7.30% MTD (unaudited, imaginary)",
     "spy": "SPY $741.25 (+0.75% last session, real)"
